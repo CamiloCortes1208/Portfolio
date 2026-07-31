@@ -18,6 +18,7 @@ import {
   SiNotion,
   SiTypescript,
   SiPostgresql,
+  SiJavascript,
 } from "react-icons/si";
 
 export const techIcons: Record<string, IconType> = {
@@ -26,6 +27,7 @@ export const techIcons: Record<string, IconType> = {
   Python: FaPython,
   SQL: SiMysql,
   TypeScript: SiTypescript,
+  JavaScript: SiJavascript,
 
   // Frameworks / Libs
   React: FaReact,

@@ -5,6 +5,7 @@
     { name: "Python", icon: "https://cdn.simpleicons.org/python", color: "#3776AB", type: "language" },
     { name: "SQL", icon: "https://cdn.simpleicons.org/mysql", color: "#4479A1", type: "language" },
     { name: "TypeScript", icon: "https://cdn.simpleicons.org/typescript", color: "#3178C6", type: "language"},
+    { name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript", color: "#F7DF1E", type: "language"},
   ];
 
 export const frameworks: Tech[] = [

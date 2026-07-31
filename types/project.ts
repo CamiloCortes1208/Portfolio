@@ -7,12 +7,14 @@ export type Tech =
   | "Next.js"
   | "React"
   | "TypeScript"
+  | "JavaScript"
   | "Node.js"
   | "Python"
   | "MongoDB"
   | "Java"
   | "PostgreSQL"
-  | "Spring Boot";
+  | "Spring Boot"
+
 
 
 export type ProjectLink = {
